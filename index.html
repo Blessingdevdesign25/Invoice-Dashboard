@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invoice Dashboard</title>
+    <link rel="stylesheet" href="./invoice.css" />
+  </head>
+  <body>
+    <div class="invoice-management-dashboard">
+      <div class="app-header">
+        <h1>Invoicify</h1>
+        <button>Create New Invoice</button>
+      </div>
+      <div class="below-header">
+        <div class="summary active">
+          <h3>Total Invoice</h3>
+          <p>128</p>
+        </div>
+        <div class="summary">
+          <h3>Paid</h3>
+          <p>564</p>
+        </div>
+        <div class="summary">
+          <h3>Outstanding</h3>
+          <p>$186,000</p>
+        </div>
+      </div>
+      <div class="invoice-dashboard">
+        <div class="filter-sidebar">
+          <h2>Filters</h2>
+          <div class="filter-options">
+            <input type="checkbox" id="all" name="all" checked />
+            <label for="all">All Invoices</label>
+          </div>
+          <div class="filter-options">
+            <input type="checkbox" id="paid" name="paid" />
+            <label for="paid">Paid</label>
+          </div>
+          <div class="filter-options">
+            <input type="checkbox" id="unpaid" name="unpaid" />
+            <label for="unpaid">Unpaid</label>
+          </div>
+          <div class="filter-options">
+            <input type="checkbox" id="overdue" name="overdue" />
+            <label for="overdue">Overdue</label>
+          </div>
+          <div class="filter-options">
+            <input type="checkbox" id="overdue" name="overdue" />
+            <label for="overdue">Pending</label>
+          </div>
+        </div>
+        <div class="invoice-table">
+          <div class="table-header">
+            <h2>List of Invoices</h2>
+          </div>
+          <div class="table-container">
+            <div class="table-sub-header">
+              <div class="cell"><h4>NAME</h4></div>
+              <div class="cell"><h4>DATE</h4></div>
+              <div class="cell"><h4>AMOUNT</h4></div>
+              <div class="cell"><h4>RECEIVER</h4></div>
+              <div class="cell"><h4>STATUS</h4></div>
+            </div>
+            <div class="invoice-row-item active">
+              <div class="cell">
+                <p>INV-2023-01-001</p>
+              </div>
+              <div class="cell">
+                <p>2023-01-10</p>
+              </div>
+              <div class="cell">
+                <p>$450.10</p>
+              </div>
+              <div class="cell">
+                <p>Tech Solutions</p>
+              </div>
+              <div class="cell">
+                <div class="row-status-green"><p>Paid</p></div>
+              </div>
+            </div>
+            <div class="invoice-row-item">
+              <div class="cell">
+                <p>Good Noms</p>
+              </div>
+              <div class="cell">
+                <p>2023-01-12</p>
+              </div>
+              <div class="cell">
+                <p>$2500.00</p>
+              </div>
+              <div class="cell">
+                <p>Pending</p>
+              </div>
+              <div class="cell">
+                <div class="row-status-yellow"><p>Pending</p></div>
+              </div>
+            </div>
+            <div class="invoice-row-item">
+              <div class="cell">
+                <p>Consulting Invoice</p>
+              </div>
+              <div class="cell">
+                <p>2023-07-22</p>
+              </div>
+              <div class="cell">
+                <p>$112.00</p>
+              </div>
+              <div class="cell">
+                <p>Global Invoicify</p>
+              </div>
+              <div class="cell">
+                <div class="row-status-green"><p>Paid</p></div>
+              </div>
+            </div>
+            <div class="invoice-row-item">
+              <div class="cell">
+                <p>Web Dev Service</p>
+              </div>
+              <div class="cell">
+                <p>2023-08-11</p>
+              </div>
+              <div class="cell">
+                <p>$12.900</p>
+              </div>
+              <div class="cell">
+                <p>Global Invoice</p>
+              </div>
+              <div class="cell">
+                <div class="row-status-red"><p>Overdue</p></div>
+              </div>
+            </div>
+            <div class="invoice-row-item">
+              <div class="cell">
+                <p>Envelad Texao</p>
+              </div>
+              <div class="cell">
+                <p>2023-08-20</p>
+              </div>
+              <div class="cell">
+                <p>$12,000.00</p>
+              </div>
+              <div class="cell">
+                <p>Epsiloning</p>
+              </div>
+              <div class="cell">
+                <div class="row-status-green"><p>Paid</p></div>
+              </div>
+            </div>
+            <div class="invoice-row-item">
+              <div class="cell">
+                <p>New Client Setup</p>
+              </div>
+              <div class="cell">
+                <p>2023-09-01</p>
+              </div>
+              <div class="cell">
+                <p>$340.50</p>
+              </div>
+              <div class="cell">
+                <p>Delta Systems</p>
+              </div>
+              <div class="cell">
+                <div class="row-status-yellow"><p>Pending</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="invoice-details-container">
+          <div class="invoice-details-title">
+            <h2>Invoice Details</h2>
+          </div>
+          <div class="Id-first-container">
+            <p>Invoice ID: INV-2833.003</p>
+            <button class="row-status-green">Paid</button>
+          </div>
+          <div class="Id-second-container">
+            <div class="invoice-details-title">
+              <h4>Alpha Corp</h4>
+            </div>
+            <div class="Id-first-container">
+              <p>Issue Date: 2022-01-11</p>
+              <p>Due Date: 2022-01-25</p>
+              <h5>Total Amount: $72,000</h5>
+            </div>
+          </div>
+          <div class="Id-third-container">
+            <div class="id-row">
+              <p>Item</p>
+              <p>Qty</p>
+              <p>Rate</p>
+              <p>Total</p>
+            </div>
+            <div class="id-row-items">
+              <p>Web Service</p>
+              <p>1</p>
+              <p>102,000</p>
+              <p>$21,000</p>
+            </div>
+            <div class="id-row-items">
+              <p>Web Design</p>
+              <p>1</p>
+              <p>12,000</p>
+              <p>$72,000</p>
+            </div>
+          </div>
+          <div class="id-buttons">
+            <button class="download-btn">Download PDF</button>
+            <button class="cancel-btn">Cancel</button>
+            <button class="edit-btn">Edit</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
